@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Παιχνίδι Imposter — Ελληνικά</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Παιχνίδι Imposter</h1>
+
+    <section class="controls">
+      <label>Αριθμός παικτών:
+        <input type="number" id="playersCount" min="3" max="16" value="5" />
+      </label>
+      <button id="startBtn">Νέα παρτίδα</button>
+      <a class="admin-link" href="admin.html" target="_blank">Διαχείριση λέξεων</a>
+    </section>
+
+    <section id="gameArea" class="hidden">
+      <div id="playerCard" class="card">
+        <h2 id="playerTitle">Παίκτης 1</h2>
+        <div id="roleArea">
+          <p id="roleText">Πάτησε το κουμπί για να δεις τον ρόλο σου.</p>
+          <p id="wordText" class="muted"></p>
+        </div>
+        <div class="card-buttons">
+          <button id="revealBtn">Δείξε ρόλο</button>
+          <button id="nextBtn" class="hidden">Επόμενος παίκτης</button>
+        </div>
+      </div>
+
+      <div id="result" class="hidden">
+        <h3>Η παρτίδα ολοκληρώθηκε</h3>
+        <p id="resultText"></p>
+        <button id="revealAllBtn">Αποκάλυψη Imposter & Λέξης</button>
+        <button id="restartBtn">Ξεκίνα ξανά</button>
+      </div>
+    </section>
+
+    <footer>
+      <small>Δημιούργημα — ελληνικό interface. Επεξεργάσου τις λέξεις στο words.json ή στην σελίδα «Διαχείριση λέξεων».</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
